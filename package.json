@@ -1,0 +1,46 @@
+{
+  "name": "clara-brand-ad-generator",
+  "version": "1.0.0",
+  "description": "AI-powered ad generation with authentic Clara branding and UX integration",
+  "main": "src/clara-ad-generator.js",
+  "scripts": {
+    "test": "node test/test-generator.js",
+    "demo": "node examples/demo.js",
+    "lint": "eslint src/",
+    "start": "node src/clara-ad-generator.js"
+  },
+  "keywords": [
+    "clara",
+    "ad-generation",
+    "brand-assets",
+    "gpt-image",
+    "slack-integration",
+    "openclaw-skill"
+  ],
+  "author": "44pixels",
+  "license": "MIT",
+  "dependencies": {
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/44-pixels/clara-brand-ad-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/44-pixels/clara-brand-ad-generator/issues"
+  },
+  "homepage": "https://github.com/44-pixels/clara-brand-ad-generator#readme",
+  "openclaw": {
+    "skillType": "brand-generator",
+    "brandAssets": "brand-assets/clara",
+    "platforms": ["meta", "google", "linkedin", "tiktok"],
+    "integrations": ["slack", "openclaw"]
+  }
+}
